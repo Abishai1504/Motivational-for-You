@@ -1,12 +1,21 @@
-// File: src/main/java/com/motivation_app/project/ProjectApplication.java
-package com.motivation_app.project;
+# Application Name
+spring.application.name=project
 
-import org.springframework.boot.SpringApplication;
-import org.springframework.boot.autoconfigure.SpringBootApplication;
+# Server Configuration
+server.port=8080
 
-@SpringBootApplication
-public class ProjectApplication {
-    public static void main(String[] args) {
-        SpringApplication.run(ProjectApplication.class, args);
-    }
-}
+# Database Configuration (MySQL)
+spring.datasource.url=jdbc:mysql://localhost:3306/motivation_db
+spring.datasource.username=root
+spring.datasource.password=root
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+
+# JPA/Hibernate Configuration
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
+
+# For H2 Database (Alternative - easier for testing)
+# spring.datasource.url=jdbc:h2:mem:testdb
+# spring.datasource.driver-class-name=org.h2.Driver
+# spring.h2.console.enabled=true
