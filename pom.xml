@@ -19,7 +19,7 @@
 
     <properties>
         <!-- change this to the version installed in your PC (commonly 17 or 21) -->
-        <java.version>17</java.version>
+        <java.version>21</java.version>
     </properties>
 
     <dependencies>
